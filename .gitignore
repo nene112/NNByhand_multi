@@ -1,0 +1,14 @@
+build/
+*.o
+*.obj
+*.exe
+*.out
+*.pyc
+__pycache__/
+
+# Generated model/test artifacts
+xor_model.txt
+3d_function_model.txt
+verify_multiio_initial.txt
+verify_multiio_cpp_final.txt
+test_output.txt
